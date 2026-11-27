@@ -98,8 +98,10 @@ Measured on the test machine; yours may differ.
   break this without notice. The permission request also uses private calls.
 - The motor is built for clicks, not for continuous use. Nobody knows what hours of this do to
   it. Strength stays within the motor's normal range, but use it at your own risk.
-- At full strength the trackpad is audible.
-- You have to keep your fingers on the trackpad. The palm rest barely carries the vibration.
+- At full strength the trackpad is audible: it buzzes along with the bass. Headphones loud enough
+  to cover that are the fix.
+- The bassline is felt with fingers on the trackpad. Through the palm rest it is mostly the kicks
+  that come through, which still works with your hands on the keyboard.
 
 ## Credits
 
