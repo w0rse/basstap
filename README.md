@@ -11,8 +11,8 @@ a 14-inch MacBook Pro (M1 Pro) on macOS 27.
 
 ## Try it
 
-You need macOS 14.2 or later, a Force Touch trackpad (MacBooks from 2015, or a Magic Trackpad 2 or
-newer), and Xcode or the Command Line Tools (`xcode-select --install`).
+You need macOS 14.2 or later and a Force Touch trackpad (MacBooks from 2015, or a Magic Trackpad 2
+or newer).
 
 One line:
 
@@ -20,10 +20,15 @@ One line:
 curl -fsSL https://raw.githubusercontent.com/w0rse/basstap/main/install.sh | sh
 ```
 
-This downloads the source, builds it on your Mac, puts the binary in `~/.local/bin/basstap` and
-starts it. Nothing needs sudo. It runs [install.sh](install.sh), so you can read what it does first.
+This downloads the latest release, puts it in `~/.local/bin/basstap` and starts it. The release is
+one binary for Apple Silicon and Intel Macs, signed with a Developer ID and notarized by Apple.
+Nothing needs sudo. The line runs [install.sh](install.sh), so you can read what it does first.
 
-Or from a clone:
+You can also download `basstap.zip` from the
+[latest release](https://github.com/w0rse/basstap/releases/latest), unzip it and run `./basstap`
+in Terminal.
+
+Or build it yourself, which needs Xcode or the Command Line Tools (`xcode-select --install`):
 
 ```bash
 git clone https://github.com/w0rse/basstap.git
@@ -35,7 +40,8 @@ make
 The first run asks whether basstap may record system audio. Choose Allow: that is how it hears
 what is playing. Nothing is recorded or saved. If you miss the prompt, switch basstap on under
 System Settings > Privacy & Security > Screen & System Audio Recording > System Audio Recording
-Only. Rebuilding changes the binary's signature, so macOS asks again after each `make`.
+Only. A binary you build yourself gets a new signature on every `make`, so macOS asks again
+after each one.
 
 Then play music and rest your fingers on the trackpad. A meter in the terminal shows the bass
 level, the note it hears, the frequencies the motor is playing, and each kick. Stop with Ctrl-C.

@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
 	<key>CFBundleIdentifier</key>
-	<string>local.basstap</string>
+	<string>io.github.w0rse.basstap</string>
 	<key>CFBundleName</key>
 	<string>basstap</string>
 	<key>CFBundleVersion</key>

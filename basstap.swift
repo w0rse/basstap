@@ -8,7 +8,7 @@
 // Build (needs Xcode or the Command Line Tools, macOS 14.2 or later): run `make`, which does
 //
 //   swiftc -O -swift-version 5 basstap.swift -o basstap -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __info_plist -Xlinker Info.plist
-//   codesign -f -s - --identifier local.basstap basstap
+//   codesign -f -s - --identifier io.github.w0rse.basstap basstap
 //
 // The Info.plist built into the binary and the signature give basstap its own name in macOS's privacy
 // settings, so the audio permission is asked for "basstap" and not for whichever app launched it.
