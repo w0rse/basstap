@@ -1,10 +1,7 @@
 MIT License
 
 Copyright (c) 2026 Andrei Povazhnyi
-
-Portions of basstap.swift (the code that opens the trackpad's haptic motor and
-plays tones on it) are from NO SPEAKER, https://github.com/os6/nospeaker:
-Copyright (c) 2026 Cody Collier
+Copyright (c) 2026 Cody Collier (the trackpad motor code, from NO SPEAKER: https://github.com/os6/nospeaker)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
