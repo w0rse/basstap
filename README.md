@@ -9,10 +9,21 @@ under them while each kick thumps through.
 It is one Swift file and an experiment, not a product. It was tested on one machine:
 a 14-inch MacBook Pro (M1 Pro) on macOS 27.
 
-## Build and run
+## Try it
 
 You need macOS 14.2 or later, a Force Touch trackpad (MacBooks from 2015, or a Magic Trackpad 2 or
-newer), and Xcode or the Command Line Tools.
+newer), and Xcode or the Command Line Tools (`xcode-select --install`).
+
+One line:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/w0rse/basstap/main/install.sh | sh
+```
+
+This downloads the source, builds it on your Mac, puts the binary in `~/.local/bin/basstap` and
+starts it. Nothing needs sudo. It runs [install.sh](install.sh), so you can read what it does first.
+
+Or from a clone:
 
 ```bash
 git clone https://github.com/w0rse/basstap.git
